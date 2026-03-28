@@ -1,0 +1,5 @@
+
+> http_server@1.0.0 dev /Users/yassadiki/Documents/workspaces/yavanha/http_server
+> npx tsc && node dist/index.js
+
+Server is running at http://localhost:8080
